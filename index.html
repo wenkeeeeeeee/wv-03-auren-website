@@ -1,0 +1,38 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>AUREN · two concept sites</title>
+<meta name="description" content="AUREN Genève: two concept websites for a fictional watchmaker. A design showcase.">
+<link rel="icon" href="data:,">
+<style>
+  :root { --bg:#103a27; --ink:#f3ead8; --mute:#bfc9b8; --line:rgba(243,234,216,.24); --go:#f3ead8; --goink:#103a27; }
+  html, body { background: var(--bg); }
+  body { margin: 0; font: 16px/1.5 system-ui, -apple-system, "Segoe UI", sans-serif; color: var(--ink); }
+  main { max-width: 760px; margin: 0 auto; padding: 56px 16px 80px; }
+  h1 { font-family: "Bodoni 72", Didot, Georgia, serif; font-size: clamp(40px, 8vw, 64px); letter-spacing: .2em; font-weight: 500; margin: 0 0 8px; }
+  p.lede { margin: 0 0 32px; color: var(--mute); }
+  ul { list-style: none; margin: 0; padding: 0; border-top: 1px solid var(--line); }
+  li { display: grid; grid-template-columns: 1fr auto; gap: 4px 16px; align-items: center; padding: 18px 0; border-bottom: 1px solid var(--line); }
+  li strong { grid-column: 1; font-size: 18px; font-weight: 700; }
+  li span { grid-column: 1; color: var(--mute); font-size: 15px; }
+  a.go { grid-column: 2; grid-row: 1 / span 2; display: inline-flex; align-items: center; min-height: 44px; padding: 0 22px; border-radius: 999px; background: var(--go); color: var(--goink); text-decoration: none; font-weight: 700; }
+  a.go:hover { background: #ffffff; }
+  footer { margin-top: 40px; color: var(--mute); font-size: 13px; }
+</style>
+<meta property="og:title" content="AUREN · two concept sites">
+<meta property="og:image" content="https://wv-03-auren.vercel.app/variants/a-wind/site/assets/og.jpg">
+</head>
+<body>
+<main>
+  <h1>AUREN</h1>
+  <p class="lede">Two concept websites for one watch, the AUREN 39. It already knows what time it is.</p>
+  <ul>
+    <li><strong>A · Wind it</strong><span>The watch shows your real local time. Drag the crown to wind it, and it turns over to show the movement.</span><a class="go" href="variants/a-wind/site/">Open</a></li>
+    <li><strong>B · Inside one second</strong><span>Scroll and the watch comes apart, rebuilds, then dives through the crystal to the beating balance wheel.</span><a class="go" href="variants/b-inside/site/">Open</a></li>
+  </ul>
+  <footer>AUREN is a fictional brand. Concept site. Images and clips are AI-generated.</footer>
+</main>
+</body>
+</html>

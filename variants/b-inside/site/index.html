@@ -1,0 +1,86 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+  <title>AUREN Genève · AUREN 39</title>
+  <meta name="description" content="AUREN 39. It already knows what time it is. Scroll inside a watch. A concept site for a fictional brand.">
+  <meta property="og:title" content="AUREN Genève · AUREN 39">
+  <meta property="og:description" content="Scroll inside a watch. A concept site for a fictional brand.">
+  <meta name="theme-color" content="#103A27">
+  <link rel="icon" href="data:image/svg+xml,%3Csvg xmlns=%22http://www.w3.org/2000/svg%22 viewBox=%220 0 32 32%22%3E%3Ccircle cx=%2216%22 cy=%2216%22 r=%2215%22 fill=%22%23103A27%22/%3E%3Ccircle cx=%2216%22 cy=%2216%22 r=%229%22 fill=%22%23E8A08C%22/%3E%3C/svg%3E">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Bodoni+Moda:ital,opsz,wght@0,6..96,400;0,6..96,500;1,6..96,400&family=Geist+Mono:wght@400;500&display=swap" rel="stylesheet">
+  <link rel="preload" as="image" href="assets/stills/watch-dial-nohands.webp">
+  <link rel="stylesheet" href="assets/media.css">
+  <link rel="stylesheet" href="css/site.css">
+<meta property="og:image" content="https://wv-03-auren.vercel.app/variants/b-inside/site/assets/og.jpg">
+</head>
+<body>
+  <header class="top">
+    <a class="mark" href="#" aria-label="AUREN Genève, back to the top"><span class="mark-name">AUREN</span><span class="mark-city">Genève</span></a>
+    <button class="btn btn-pre" type="button" data-preorder>Pre-order</button>
+  </header>
+
+  <main class="stage" aria-label="AUREN 39">
+    <canvas class="gl" aria-hidden="true"></canvas>
+    <svg class="lineart" aria-hidden="true"></svg>
+    <video class="loop" muted loop playsinline preload="auto" aria-hidden="true"></video>
+    <div class="shade" aria-hidden="true"></div>
+    <svg class="labels" aria-hidden="true"></svg>
+
+    <!-- hero -->
+    <h1 class="wit">
+      <span class="wit-a"><span>It already</span><span>knows</span></span>
+      <span class="wit-b"><span>what time</span><span>it is.</span></span>
+    </h1>
+    <p class="yourtime"><span class="yt-k">Your time</span><span class="yt-dot">·</span><span class="yt-city">Here</span><span class="yt-dot">·</span><span class="yt-clock">--:--:--</span></p>
+    <p class="hint"><span>Scroll inside</span><i aria-hidden="true"></i></p>
+    <p class="model">AUREN 39<span>Automatic · 39 mm</span></p>
+
+    <!-- story captions (scrubbed) -->
+    <p class="cap cap-set"><b>10:10</b><span>Set for the photograph.</span></p>
+    <p class="cap cap-parts cap-r"><b>Five parts</b><span>One second of work, taken apart.</span></p>
+    <p class="cap cap-back"><b>And back.</b><span>Not a scratch.</span></p>
+    <p class="cap cap-dive"><b>Through the crystal.</b><span></span></p>
+
+    <!-- heartbeat -->
+    <section class="beat" aria-label="The heartbeat">
+      <p class="beat-num" aria-label="28,800"></p>
+      <p class="beat-unit">beats an hour</p>
+      <p class="beat-live"><span>Since you arrived</span><b class="beat-count">0</b></p>
+    </section>
+
+    <!-- straps -->
+    <section class="straps" aria-label="Pick a strap">
+      <p class="strap-idx"><b>01</b> / 04</p>
+      <h2 class="strap-name" aria-live="polite"><span>Green</span><span>leather</span></h2>
+      <p class="strap-hint">Drag, or pick one</p>
+      <div class="strap-picks" role="group" aria-label="Straps">
+        <button type="button" data-strap="0" aria-pressed="true">Green leather</button>
+        <button type="button" data-strap="1">Black rubber</button>
+        <button type="button" data-strap="2">Steel bracelet</button>
+        <button type="button" data-strap="3">Tan suede</button>
+      </div>
+    </section>
+
+    <!-- wrist -->
+    <section class="wrist" aria-label="On the wrist">
+      <div class="wrist-col">
+      <p class="wrist-mark">AUREN</p>
+      <p class="wrist-city">Genève</p>
+      <p class="wrist-buy"><span class="price">CHF 4,800</span><button class="btn btn-solid" type="button" data-preorder>Pre-order</button></p>
+      </div>
+    </section>
+
+    <footer class="foot">AUREN is a fictional brand. Concept site. Images and clips are AI-generated.</footer>
+  </main>
+
+  <div class="track" aria-hidden="true"></div>
+  <div class="toast" role="status" aria-live="polite"></div>
+
+  <script src="js/vendor/lenis.min.js"></script>
+  <script type="module" src="js/main.js"></script>
+</body>
+</html>

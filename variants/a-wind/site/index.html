@@ -1,0 +1,117 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>AUREN 39 · It already knows what time it is</title>
+<meta name="description" content="AUREN 39, an automatic watch from Genève that already knows what time it is. A concept site.">
+<meta property="og:title" content="AUREN 39">
+<meta property="og:description" content="It already knows what time it is.">
+<meta name="theme-color" content="#103926">
+<link rel="icon" href="data:image/svg+xml,%3Csvg xmlns=%22http://www.w3.org/2000/svg%22 viewBox=%220 0 32 32%22%3E%3Ccircle cx=%2216%22 cy=%2216%22 r=%2214%22 fill=%22%23103926%22 stroke=%22%23F3EAD8%22 stroke-width=%222%22/%3E%3Cpath d=%22M16 16V7M16 16l6 4%22 stroke=%22%23F3EAD8%22 stroke-width=%222%22 stroke-linecap=%22round%22/%3E%3C/svg%3E">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Archivo:ital,wdth,wght@0,62..125,100..900;1,62..125,100..900&family=Newsreader:ital,opsz,wght@1,6..72,300..500&display=swap" rel="stylesheet">
+<link rel="preload" href="assets/img/dial.webp" as="image">
+<link rel="preload" href="assets/img/lines.png" as="image">
+<link rel="stylesheet" href="assets/media.css">
+<link rel="stylesheet" href="css/site.css">
+<meta property="og:image" content="https://wv-03-auren.vercel.app/variants/a-wind/site/assets/og.jpg">
+</head>
+<body class="is-intro">
+<header class="bar">
+  <a class="mark" href="#top" aria-label="AUREN Genève, back to top"><span class="mark__name">AUREN</span><span class="mark__city">Genève</span></a>
+  <button class="pill js-preorder" type="button">Pre-order</button>
+</header>
+
+<main id="top">
+  <!-- HERO: the live watch you wind -->
+  <section class="hero" aria-label="AUREN 39, showing your local time">
+    <div class="hero__stage">
+      <svg class="build" aria-hidden="true"></svg>
+
+      <div class="obj" aria-hidden="true">
+        <div class="obj__still">
+          <img class="obj__dial" src="assets/img/dial.webp" alt="" width="1024" height="1024" decoding="async">
+          <img class="obj__lines" src="assets/img/lines.png" alt="" width="1024" height="1024" decoding="async">
+          <canvas class="obj__hands"></canvas>
+        </div>
+        <canvas class="obj__flip"></canvas>
+      </div>
+
+      <svg class="arc" aria-hidden="true"></svg>
+
+      <div class="crown" role="slider" tabindex="0" aria-label="Wind the crown: drag up or down, or use the arrow keys"
+           aria-valuemin="0" aria-valuemax="100" aria-valuenow="0">
+        <span class="crown__knurl"></span>
+        <span class="crown__cue"><i></i><b>Wind me</b></span>
+      </div>
+
+      <h1 class="line line--l"><span>It already knows</span></h1>
+      <p class="line line--r"><span>what time it&nbsp;is.</span></p>
+
+      <p class="yourtime"><span class="yourtime__dot"></span><span class="js-city">Your time</span></p>
+      <p class="wound" aria-live="polite"><span class="js-wound">0</span>% wound</p>
+
+      <button class="turnback" type="button" tabindex="-1"><span>Turn back</span></button>
+      <p class="settag">Set to 10:10, for the photo.</p>
+    </div>
+  </section>
+
+  <!-- 1 · THE HEARTBEAT -->
+  <section class="beat" aria-label="The heartbeat">
+    <div class="beat__stage">
+      <div class="beat__eye">
+        <video class="beat__video" muted loop playsinline preload="none" poster="assets/img/balance-poster.webp"
+               data-src="assets/video/balance.mp4" data-src-m="assets/video/balance-m.mp4"></video>
+      </div>
+      <p class="beat__kicker">Beats this hour, so far</p>
+      <p class="beat__count"><span class="js-beats">0</span></p>
+      <p class="beat__of">of <b>28,800</b> an hour</p>
+    </div>
+  </section>
+
+  <!-- 2 · PICK A STRAP -->
+  <section class="strap" aria-label="Pick a strap">
+    <div class="strap__stage">
+      <p class="strap__kicker">Pick a strap <span class="js-strap-n">01 / 04</span></p>
+      <div class="strap__obj" aria-hidden="true">
+        <img data-k="leather" src="assets/img/strap-leather.webp" alt="" loading="lazy" decoding="async">
+        <img data-k="rubber" src="assets/img/strap-rubber.webp" alt="" loading="lazy" decoding="async">
+        <img data-k="steel" src="assets/img/strap-steel.webp" alt="" loading="lazy" decoding="async">
+        <img data-k="suede" src="assets/img/strap-suede.webp" alt="" loading="lazy" decoding="async">
+      </div>
+      <h2 class="strap__name" aria-live="polite"><span class="js-strap-name">Green leather</span></h2>
+      <div class="strap__picks" role="group" aria-label="Straps">
+        <button type="button" data-k="leather" class="is-on"><i style="--c:#2f5a3c"></i>Green leather</button>
+        <button type="button" data-k="rubber"><i style="--c:#1b1d1f"></i>Black rubber</button>
+        <button type="button" data-k="steel"><i style="--c:#c9ccce"></i>Steel bracelet</button>
+        <button type="button" data-k="suede"><i style="--c:#b07a45"></i>Tan suede</button>
+      </div>
+      <p class="strap__hint" aria-hidden="true">Drag sideways</p>
+    </div>
+  </section>
+
+  <!-- 3 · ON THE WRIST -->
+  <section class="wrist" aria-label="On the wrist">
+    <div class="wrist__stage">
+      <div class="wrist__pic"><img src="assets/img/wrist-wide.webp" alt="The AUREN 39 on a wrist, green leather strap" loading="lazy" decoding="async"></div>
+      <p class="wrist__word" aria-hidden="true"><span>A</span><span>U</span><span>R</span><span>E</span><span>N</span></p>
+      <div class="wrist__buy">
+        <p class="wrist__model">AUREN 39 · Automatic · Genève</p>
+        <button class="buy js-preorder" type="button"><span>CHF 4,800</span><span class="buy__dot"></span><span>Pre-order</span></button>
+      </div>
+    </div>
+  </section>
+</main>
+
+<footer class="foot">AUREN is a fictional brand. Concept site.</footer>
+
+<div class="toast" role="status" aria-live="polite"></div>
+
+<script src="js/vendor/gsap.min.js"></script>
+<script src="js/vendor/ScrollTrigger.min.js"></script>
+<script src="js/vendor/lenis.min.js"></script>
+<script src="js/main.js"></script>
+</body>
+</html>
